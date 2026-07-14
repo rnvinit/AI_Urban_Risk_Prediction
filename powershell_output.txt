@@ -1,0 +1,25 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260714165451
+Username: VINIT\Vinit_cde4cah
+RunAs User: VINIT\Vinit_cde4cah
+Configuration Name: 
+Machine: VINIT (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 24936
+PSVersion: 5.1.26100.8737
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8737
+BuildVersion: 10.0.26100.8737
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is powershell_output.txt
+PS C:\Users\Vinit_cde4cah\AI_Urban_Risk_Prediction>
+(venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20260714165502
+**********************
