@@ -32,3 +32,9 @@ Research prototype; not a validated public-safety operational system. Evaluate d
 
 ## Maintainer
 [Vinit Kumar Shukla](https://github.com/rnvinit)
+
+## Reproducibility and validation status
+
+**Important:** Dashboard feature importance is currently a random placeholder, not SHAP. Risk label mapping also requires correction before interpreting predictions.
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for source-reviewed execution instructions, methodological findings and outstanding validation requirements.
